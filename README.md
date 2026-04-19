@@ -77,4 +77,3 @@ Update `BOX_PATH` and `IMG_PATH` in the notebook's Data Loading section to point
 
 Oluwamayowa Samuel Adebambo  
 MSc Data Science & AI — Oxford Brookes University  
-[LinkedIn](https://linkedin.com/in/) | [GitHub](https://github.com/samadebambo)
